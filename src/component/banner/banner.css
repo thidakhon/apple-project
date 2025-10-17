@@ -1,0 +1,139 @@
+.banner {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: center;
+ 
+}
+
+.banner picture,
+.banner img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.banner .overlay {
+  position: absolute;
+  inset: 0;
+
+  z-index: 1;
+}
+
+.banner .content {
+  position: absolute;
+  z-index: 2;
+  max-width: 600px;
+  padding: 2rem;
+  margin: 0 auto;
+  left: 50%;
+  transform: translateX(-50%);
+ 
+}
+
+/* Primary variant: content near top */
+.banner.primary .content {
+  top: 5%;
+  
+}
+
+/* Secondary variant: content near bottom */
+.banner.secondary .content {
+  bottom: 5%;
+}
+.banner.tertiary .content {
+  top: 5%;
+}
+.banner.quaternary .content {
+  bottom: 5%;
+}
+.banner.tertiary h1,
+.banner.tertiary p {
+  color: white;
+}
+.banner.quaternary h1,
+.banner.quaternary p {
+  color: white;
+}
+/* Logo */
+.banner .logo {
+  max-width: 120px;
+  margin: 0 auto 1.5rem;
+  filter: brightness(0) invert(1);
+}
+
+/* Heading */
+.banner h1 {
+  font-size: 1rem;      /* smaller font */
+  line-height: 1.1;
+  margin: 0 0 0.5rem 0;
+}
+
+/* Paragraph */
+.banner p {
+  font-size: 1rem;      /* smaller font */
+  margin-bottom: 1rem;
+  line-height: 1.1;
+  color: #000000;
+}
+
+/* Buttons */
+.banner a.button {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;   /* smaller padding */
+  font-size: 0.9rem;        /* smaller font */
+  font-weight: 600;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  min-width: 120px;         /* slightly smaller */
+}
+
+.banner a.button:hover {
+  background-color: #e5e5e5;
+}
+
+.banner .button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  flex-wrap: nowrap; /* prevent wrapping */
+  margin-top: 1.5rem;
+}
+/* Responsive */
+@media (max-width: 12000px) {
+  .banner h1 {
+    font-size: 3rem;      /* smaller on mobile */
+  }
+
+  .banner p {
+    font-size: 1rem;      /* smaller on mobile */
+  }
+
+  .banner .logo {
+    max-width: 90px;
+  }
+
+  .banner .content {
+    padding: 1.5rem;
+    max-width: 90vw;
+  }
+
+  .banner a.button {
+    font-size: 0.85rem;     /* smaller buttons on mobile */
+    padding: 0.5rem 1.25rem;
+    min-width: 100px;
+  }
+}

@@ -1,0 +1,29 @@
+.trade-in-banner {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  width: 313px;
+  height: 240px;
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.trade-in-icon {
+  max-width: 50px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.trade-in-heading {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--text-color, #1d1d1f);
+}
+
+.trade-in-heading .highlight {
+  color: var(--highlight-color, #0070c9);
+}
+
+

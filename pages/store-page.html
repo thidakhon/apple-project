@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple Store</title>
+
+  <!-- Load Web Components -->
+  <script type="module" src="/src/component/component.js" defer></script>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/src/component/component.css" />
+  <link rel="stylesheet" href="./store-page.css" />
+</head>
+<body>
+  <header>
+    <base-header></base-header>
+    <apple-hamburger></apple-hamburger>
+  </header>
+
+  <section class="inline-banner">
+    <inline-banner
+      message="For a limited time, shop tax-free on select products in certain states — online and in-store"
+      link-text="Learn more"
+      icon-src="/src/assets/icon/arrow.svg">
+    </inline-banner>
+  </section>
+
+  <section class="the-hold">
+    <!-- Store Header -->
+    <section class="store-header">
+      <h1>Store. The best way to buy the product you love.</h1>
+      <div class="profile-group">
+        <profile-help
+          img-src="/src/assets/img/store-chat-specialist-icon-202506_AV2.jpeg"
+          heading="Need shopping help?"
+          link-text="Chat with a Specialist"
+          icon-src="/src/assets/icon/arrow1.svg">
+        </profile-help>
+        <profile-help
+          img-src="/src/assets/icon/image.svg"
+          heading="Visit an Apple Store"
+          link-text="Find one near you"
+          icon-src="/src/assets/icon/arrow1.svg">
+        </profile-help>
+      </div>
+    </section>
+
+    <!-- Product Carousel -->
+    <section class="product-carousel">
+      <myapp-small-scroll
+        images="/src/assets/store-img/store-card-13-mac-nav-202503.png,
+                /src/assets/store-img/store-card-13-iphone-nav-202502_GEO_US.png,
+                /src/assets/store-img/store-card-13-ipad-nav-202405.png,
+                /src/assets/store-img/store-card-13-watch-nav-202409.png,
+                /src/assets/store-img/store-card-13-vision-pro-nav-202401.png,
+                /src/assets/store-img/store-card-13-airpods-nav-202409.png,
+                /src/assets/store-img/store-card-13-airtags-nav-202108.png,
+                /src/assets/store-img/store-card-13-appletv-nav-202210.png,
+                /src/assets/store-img/store-card-13-homepod-nav-202301.png,
+                /src/assets/store-img/store-card-13-accessories-nav-202503.png"
+        captions="Mac,iPhone,iPad,Apple Watch,Apple Vision Pro,AirPods,AirTag,Apple TV,HomePod,Accessories">
+      </myapp-small-scroll>
+    </section>
+
+    <!-- Scroll Section 1 -->
+    <section class="scroll-sections">
+      <h1 class="h1">The latest. Take a look at what's new, right now.</h1>
+      <big-scroll
+        images="/src/assets/store-img/store-card-40-iphone-16-pro-202409_GEO_US.jpeg,
+                /src/assets/img1/promo_macbook_air_avail__e8ksaudoisey_large.jpg,
+                /src/assets/store-img/store-card-40-bts-offer-featured-202505.jpeg,
+                /src/assets/store-img/store-card-40-ipad-air-202503.jpeg,
+                /src/assets/store-img/store-card-40-watch-s10-202409.jpeg,
+                /src/assets/store-img/store-card-40-iphone-16e-202502_GEO_US.jpeg,
+                /src/assets/store-img/store-card-40-ipad-202503.jpeg,
+                /src/assets/store-img/store-card-40-mac-studio-202503.jpeg,
+                /src/assets/store-img/store-card-40-iphone-16-202409_GEO_US.jpeg,
+                /src/assets/store-img/store-card-40-watch-ultra-202409_GEO_US.jpeg,
+                /src/assets/store-img/store-card-40-watch-bands-202503.jpeg"
+        headings="iPhone 16 Pro,MacBook Air,,iPad Air,Apple Watch Series 10,iPhone 16E,iPad,Mac Studio,iPhone 16,Apple Watch Ultra 2,Show your true colors."
+        paragraphs1=",,,LIMITED-TIME OFFER,,, , , , ,Apple Watch Bands"
+        paragraphs2="Apple Intelligence,Apple Intelligence,Save on Mac and iPads for<br>college choose AirPods<br>or an eligible accessory.,Apple Intelligence,Thinstant classic.,Apple Intelligence,Lovable. Drawable. Magical.,Apple Intelligence,Apple Intelligence,New finish. Never quit.,"
+        colors="white,black,black,black,black,black,black,black,white,white,black"
+        paragraphs3="From $999 or $41.62/mo. for 24 mo.*,From $999 or $83.25/mo. for 12 mo.*, ,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*">
+      </big-scroll>
+    </section>
+
+    <!-- Scroll Section 2 -->
+    <section class="scroll-sections">
+      <h1 class="h1">Help is here. Whenever and however you need it.</h1>
+      <big-scroll
+        images="/src/assets/store-img/store-card-50-specialist-help-202506.jpeg,
+                /src/assets/store-img/store-card-50-specialist-video-202409.jpeg,
+                /src/assets/store-img/store-card-50-taa-202505.jpeg,
+                /src/assets/store-img/store-card-50-TAA-202310.jpeg,
+                /src/assets/store-img/store-card-50-personal-setup-202408_GEO_US.jpeg,
+                /src/assets/store-img/store-card-50-genius-202108.jpeg,
+                /src/assets/store-img/store-card-50-TAA-202310.jpeg,
+                /src/assets/store-img/store-card-50-TAA-202310.jpeg"
+        headings="Shop one-on-one with a <br>Specialist.online or in a store.,Shop with a specialist over video.,Explore Apple Intelligence,Join free session at your Apple Store.,Set up your new device with help from a specialist.,Get expert service and support at the Genius Bar.Get expert service and support at the Genius Bar.,Get expert service and support at the Genius Bar.,Get expert service and support at the Genius Bar."
+        paragraphs1="APPLE SPECIALIST,,TODAY AT APPLE,TODAY AT APPLE,personal setup,"
+        paragraphs2=",Choose your next device in a guided one-way video session.,Come try it for yourself in a free session at the Apple Store.,Let us guide you through data transfer, the latest features and more in an online one-on-one session."
+        colors="black,black,black,black,black,black">
+      </big-scroll>
+    </section>
+
+    <!-- Apple Store Difference -->
+    <div class="trade-banner-wrapper">
+      <h1>The Apple Store difference. Even more reasons to shop with us.</h1>
+      <div class="trade-banner-list">
+        <trade-in-banner
+          icon="/src/assets/icon/iconizer-image(11).svg"
+          heading='<span class="highlight">Trade in your current device.</span> Get credit toward a new one.'
+          style="--text-color: #222; --highlight-color:#007aff;">
+        </trade-in-banner>
+        <trade-in-banner
+          icon="/src/assets/icon/iconizer-image (8).svg"
+          heading='Make them yours. <span class="highlight">Engrave a mix of emoji, names, and numbers for free.</span>'
+          style="--text-color: #222; --highlight-color: #ac39ff;">
+        </trade-in-banner>
+        <trade-in-banner
+          icon="/src/assets/icon/iconizer-image (10).svg"
+          heading='Get a <span class="highlight">personalized shopping</span> experience in the <span class="highlight">Apple Store app.</span>'
+          style="--text-color: #222; --highlight-color:#3f6eb8;">
+        </trade-in-banner>
+        <trade-in-banner
+          icon="/src/assets/icon/iconizer-image (1).svg"
+          heading='Pay in full or <span class="highlight">pay over time.</span> Your choice'
+          style="--text-color: #222; --highlight-color:#008009;">
+        </trade-in-banner>
+        <trade-in-banner
+          icon="/src/assets/icon/iconizer-image (9).svg"
+          heading='Enjoy <span class="highlight">two-hour delivery</span> from an Apple Store, <span class="highlight">free delivery,</span> or <span class="highlight">easy pickup.</span>'
+          style="--text-color: #222; --highlight-color:#008009;">
+        </trade-in-banner>
+        <trade-in-banner
+          icon="/src/assets/icon/transparent_1753944348_8942.svg"
+          heading='<span class="highlight">Customize</span> Your Mac and create your own style of Apple Watch.'
+          style="--text-color: #222; --highlight-color:#b64400;">
+        </trade-in-banner>
+      </div>
+    </div>
+
+    <!-- Scroll Section 3 -->
+    <section class="scroll-sections">
+      <h1 class="h1">Savings and offers. Exclusive deals, special stores and more.</h1>
+      <big-scroll
+        images="/src/assets/store-img/iphone-card-40-carriertrade-202409.jpeg,
+                /src/assets/store-img/store-card-40-bts-edu-macbook-air-ipad-air-202503.jpeg,
+                /src/assets/store-img/store-card-40-refurb-202408.jpeg,
+                /src/assets/store-img/store-card-40-business-202506.jpeg,
+                /src/assets/store-img/store-card-40-gov-202503.jpeg,
+                /src/assets/store-img/store-card-40-bts-edu-macbook-air-ipad-air-202503.jpeg,
+                /src/assets/store-img/store-card-40-business-202506.jpeg,
+                /src/assets/store-img/store-card-40-refurb-202408.jpeg,
+                /src/assets/store-img/store-card-40-refurb-202408.jpeg"
+        headings="Shop one-on-one with a Specialist.,Shop with a Specialist over video.,Explore Apple Intelligence.,iPad Air,Apple Watch Series 10,iPhone 16E,Explore Apple Intelligence.,Explore Apple Intelligence.,Explore Apple Intelligence."
+        paragraphs1="APPLE SPECIAL,,,TODAY AT APPLE,,"
+        paragraphs2=",Choose your next device in a guided one-way<br>video session,,Apple Intelligence,Thinstant classic.,Apple Intelligence"
+        colors="black,black,black,white,black,black,,black,black"
+        paragraphs3=",,,,From $999 or $83.25/mo. for 12 mo.*,From $999 or $83.25/mo. for 12 mo.*">
+      </big-scroll>
+    </section>
+
+    <!-- Store Footer -->
+    <div class="store-footer">
+      <h1>Quick Links</h1>
+      <div class="arrow-button-group">
+        <arrow-button label="Find a Store"></arrow-button>
+        <arrow-button label="Order Status"></arrow-button>
+        <arrow-button label="Shopping Help"></arrow-button>
+        <arrow-button label="Returns"></arrow-button>
+        <arrow-button label="Your Saves"></arrow-button>
+      </div>
+    </div>
+  </section>
+
+  <base-footer></base-footer>
+</body>
+</html>

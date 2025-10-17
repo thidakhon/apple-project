@@ -1,0 +1,91 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  background-color: #fff;
+}
+
+/* Header Styles */
+.apple-header {
+  background-color: #f5f5f7;
+  border-bottom: 1px solid #d2d2d7;
+  padding: 0.5rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo img {
+  width: 18px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #1d1d1f;
+  font-size: 14px;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-links li a:hover {
+  color: #0071e3;
+}
+
+/* Nav icons container as flex to align icons horizontally */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* All nav icons same size and spacing */
+.nav-icons a img {
+  width: 18px;
+  margin-left: 16px;
+}
+
+/* Hide the bar-logo by default */
+.bar-logo {
+  display: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 834px) {
+  /* Hide nav links on small screens */
+  .nav-links {
+    display: none;
+  }
+
+  /* Show the bar-logo (hamburger menu) on small screens */
+  .bar-logo {
+    display: inline-block; /* inline-block to keep inline with other icons */
+  }
+}
+#hamburger-trigger{
+  border: none;
+  margin-left: 0.5rem;
+  background-color:  #f5f5f7;
+  ;
+}

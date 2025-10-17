@@ -1,0 +1,13 @@
+import "./base-header/base-header.js";
+import "./base-button/base-button.js";
+import "./banner/banner.js";
+import "./footer/footer.js";
+import "./base-scroll/base-scroll.js";
+import "./auto-img/auto-img.js";
+import "./notification-bar/notification-bar.js";
+import "./help-profile/help-profile.js";
+import "./small-scroll/small-scroll.js";
+import "./big-scroll/big-scroll.js";
+import "./trade-in-banner/trade-in-banner.js";
+import "./arrow-button/arrow-button.js";
+import "./humburger-bar/humburger-bar.js";

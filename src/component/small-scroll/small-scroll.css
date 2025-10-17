@@ -1,0 +1,102 @@
+myapp-small-scroll {
+  display: block;
+  max-width: 100%;
+  
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+myapp-small-scroll.myapp-small-scroll-active {
+  transform: scale(0.95);
+ 
+}
+
+.myapp-scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.myapp-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 16px;
+  padding: 8px;
+}
+
+.myapp-scroll-track {
+  display: flex;
+  scroll-snap-type: x mandatory;
+}
+
+.myapp-scroll-item {
+  width: 120px;
+  height: 100px;
+}
+
+.myapp-scroll-item img {
+  width: 120px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.myapp-caption {
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.myapp-carousel-arrow {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 16px;
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.myapp-prev-arrow {
+  left: 8px;
+}
+
+.myapp-next-arrow {
+  right: 8px;
+}
+
+@media (max-width: 730px) {
+  .myapp-scroll-item img {
+    width: 100px;
+    height: 65px;
+  }
+
+  .myapp-carousel-arrow {
+    font-size: 14px;
+    width: 24px;
+    height: 24px;
+  }
+}
+.myapp-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 16px;
+  padding: 8px;
+
+  /* Hide scrollbar - Chrome, Safari, Edge */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.myapp-scroll-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}

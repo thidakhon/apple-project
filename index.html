@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uniform Secondary Banners</title>
+  <script type="module" src="src/component/component.js" defer></script>
+  <link rel="stylesheet" href="src/component/component.css" />
+  <link rel="stylesheet" href="./index.css">
+  <style>
+    /* Ensure wrap class displays as two columns on screens wider than 730px */
+  </style>
+</head>
+<body>
+  <header>
+    <base-header></base-header>
+    <apple-hamburger></apple-hamburger>
+  </header>
+
+  <main>
+    <section class="banner-section">
+      <!-- All 9 banners with identical attributes -->
+      <banner-component
+        variant="primary"
+        background-mobile="./src/assets/img1/hero_iphone_family__fuz5j2v5xx6y_largetall.jpg"
+        background-desktop="./src/assets/img1/hero_iphone_family__fuz5j2v5xx6y_mediumtall.jpg"
+        heading="iPhone"
+        paragraph="Meet the iPhone 16 family"
+        primary-button-label="Learn more"
+        primary-button-variant="tertiary"
+        secondary-button-label="Shop now"
+        secondary-button-variant="quaternary">
+      </banner-component>
+
+      <banner-component
+        variant="secondary"
+        background-mobile="./src/assets/img1/hero_apple_intelligence_visual_intelligence_startframe__j7ip (1).jpg"
+        background-desktop="./src/assets/img1/hero_apple_intelligence_visual_intelligence_startframe__j7ip.jpg"
+        heading="Apple Intelligence"
+        paragraph="Turn a poster into a Calendar event with visual Intelligence."
+        primary-button-label="Watch the clip"
+        primary-button-variant="primary"
+        secondary-button-label="Learn more"
+        secondary-button-variant="secondary">
+      </banner-component>
+
+      <div class="wrap">
+        <!-- Repeat the banner-component with the same attributes for each banner -->
+        <banner-component
+          variant="tertiary"
+          background-mobile="./src/assets/img1/d1994ae7-42fb-41c1-a165-666fd02d3910.jpeg"
+          background-desktop="./src/assets/img1/d1994ae7-42fb-41c1-a165-666fd02d3910.jpeg"
+          heading="iPda Pro<br>"
+          paragraph="Unbelievably thin .Incredibly powerful.<br
+          >"
+          primary-button-label="Learn more"
+          primary-button-variant="tertiary"
+          secondary-button-label="Buy"
+          secondary-button-variant="quaternary">
+        </banner-component>
+
+        <banner-component
+          variant="primary"
+          background-mobile="./src/assets/img1/promo_macbook_air_avail__e8ksaudoisey_large.jpg"
+          background-desktop="./src/assets/img1/promo_macbook_air_avail__e8ksaudoisey_large.jpg"
+          heading="MacBook Air"
+          paragraph="Sky blue color.<br>sky high performance with M4 "
+          primary-button-label="Learn more"
+          primary-button-variant="tertiary"
+          secondary-button-label="Buy"
+          secondary-button-variant="quaternary">
+        </banner-component>
+
+        <banner-component
+          variant="primary"
+          background-mobile="./src/assets/img1/promo_apple_watch_series_10_avail_lte__c70y29goir42_medium.jpg"
+          background-desktop="./src/assets/img1/promo_apple_watch_series_10_avail_lte__c70y29goir42_large.jpg"
+          logoSrc="./src/assets/logo/apple-card.png";
+          heading="Watch"
+          paragraph="SERIRS 10.<br>Thinstant classic "
+          primary-button-label="Learn more"
+          primary-button-variant="tertiary"
+          secondary-button-label="Buy"
+          secondary-button-variant="quaternary">
+        </banner-component>
+
+        <banner-component
+          variant="quaternary"
+          background-mobile="./src/assets/img1/promo_airpods_pro_2_avail__vkitqi3okwie_medium.jpg"
+          background-desktop="./src/assets/img1/promo_airpods_pro_2_avail__vkitqi3okwie_large.jpg"
+          heading="AirPods Pro2"
+          paragraph="Now with a hearing Aid feature."
+          primary-button-label="Learn more"
+          primary-button-variant="tertiary"
+          secondary-button-label="Buy"
+          secondary-button-variant="quaternary">
+        </banner-component>
+
+        <banner-component
+          variant="fifth"
+          background-mobile="./src/assets/img1/promo_iphone_tradein__bugw15ka691e_medium.jpg"
+          background-desktop="./src/assets/img1/promo_iphone_tradein__bugw15ka691e_large.jpg"
+          heading="Trade In"
+          paragraph="Get $160-$600 in credit when you trade in iPhone 12 or higher."
+          primary-button-label="Get your estimate"
+          primary-button-variant="tertiary"
+          secondary-button-variant="primary">
+        </banner-component>
+
+        <banner-component
+          variant="primary"
+          background-mobile="./src/assets/img1/card.jpeg"
+          background-desktop="./src/assets/img1/card1.jpeg"
+          heading="Card"
+          paragraph="Get up to 3% Daily Cash back with every purchase."
+          primary-button-label="Learn more"
+          primary-button-variant="tertiary"
+          secondary-button-label="Apply now"
+          secondary-button-variant="quaternary">
+        </banner-component>
+      </div>
+    </section>
+
+    <section class="image-carousel">
+      <image-carousel
+        images="
+          ./src/assets/img/980x551.jpg,
+          ./src/assets/img/980x551 (1).jpg,
+          ./src/assets/img/980x551 (2).jpg,
+          ./src/assets/img/980x551 (3).jpg,
+          ./src/assets/img/980x551 (4).jpg,
+          ./src/assets/img/980x551 (5).jpg
+        "
+        mobile-images="
+          ./src/assets/img/274x593.jpg,
+          ./src/assets/img/274x593 (1).jpg,
+          ./src/assets/img/274x593 (2).jpg,
+          ./src/assets/img/274x593 (3).jpg,
+          ./src/assets/img/274x593 (4).jpg,
+          ./src/assets/img/274x593 (5).jpg
+        ">
+      </image-carousel>
+    </section>
+
+    <section class="infinite-carousel">
+      <infinite-carousel
+        images="
+          ./src/assets/img/417x236 (1).jpg,
+          ./src/assets/img/417x236 (2).jpg,
+          ./src/assets/img/417x236 (3).jpg,
+          ./src/assets/img/417x236.jpg,
+          ./src/assets/img/417x236 (1).jpg,
+          ./src/assets/img/417x236 (2).jpg
+        "
+        speed="5">
+      </infinite-carousel>
+    </section>
+  </main>
+
+  <footer>
+    <base-footer></base-footer>
+  </footer>
+</body>
+</html>
